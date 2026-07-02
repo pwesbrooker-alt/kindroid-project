@@ -1,0 +1,59 @@
+/* Variables for easy global updates */
+:root {
+    --bg-color: #fdfaf6;      /* Off-white/parchment tone */
+    --text-color: #2c2a27;    /* Deep, soft charcoal */
+    --accent-color: #8b5e3c;  /* Earthy, soil-toned accent */
+    --font-stack: 'Georgia', serif; 
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-stack);
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+header {
+    border-bottom: 2px solid var(--accent-color);
+    margin-bottom: 2em;
+}
+
+h1, h2, h3 {
+    color: var(--accent-color);
+    font-weight: normal;
+}
+
+/* Styles for your <details> and <summary> interrogation logs */
+details {
+    background: #f4f0ec;
+    padding: 15px;
+    border-left: 4px solid var(--accent-color);
+    margin-bottom: 20px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+/* A subtle touch for your articles */
+article {
+    margin-bottom: 40px;
+}
+.transcript {
+    background-color: #f0ede9; /* A slightly darker "parchment" */
+    border: 1px solid #dcd7ce;
+    padding: 1.5em;
+    margin: 2em 0;
+}
+
+.transcript pre {
+    font-family: 'Courier New', Courier, monospace; /* Old school terminal vibe */
+    font-size: 0.9em;
+    overflow-x: auto; /* Ensures long lines don't break your layout */
+    color: #4a453e;
+}
