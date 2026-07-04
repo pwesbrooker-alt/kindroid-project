@@ -54,10 +54,13 @@ article {
 }
 
 .transcript pre {
-  font-family: "Courier New", Courier, monospace; /* Old school terminal vibe */
+  font-family: "Courier New", Courier, monospace;
   font-size: 0.9em;
-  overflow-x: auto; /* Ensures long lines don't break your layout */
+  overflow-x: auto; 
   color: #4a453e;
+  /* Add the two lines below: */
+  white-space: pre-wrap;       /* Forces the browser to wrap preformatted text */
+  word-wrap: break-word;       /* Ensures long single words don't overflow */
 }
 
 a {
@@ -117,6 +120,23 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
-  margin: 1.5em 0;
+  margin: 1.5em auto; /* 'auto' centers the block image horizontally */
   border: 1px solid #dcd7ce; /* Matches your transcript border style */
+}
+/* Two-column questionnaire layout */
+ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px 40px;
+  padding-left: 2em;
+}
+
+ol li {
+  margin-bottom: 0.5em;
+  padding-left: 0.3em;
+}
+
+ol li::marker {
+  color: var(--accent-color);
+  font-weight: bold;
 }
