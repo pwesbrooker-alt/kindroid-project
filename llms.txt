@@ -1,0 +1,33 @@
+# Kindroid Prehistory Project 2026
+
+An exploratory project investigating the use of AI persona simulations (via Kindroid.AI) for prehistoric character reconstruction, experimental anthropology, and creative narrative support[cite: 1, 2].
+
+> "A Researcher’s Approach to AI Persona Simulation for Prehistoric Modelling and Reconstruction"[cite: 1, 2]
+
+## Overview
+This site documents an experiment using Kindroid AI's memory management systems and the Ember Large Language Model (LLM) to model synthetic prehistoric personas[cite: 2, 3]. Rather than functioning as generic companions, these chatbots are built using specific archaeological evidence, backstories, and persona scripts to reflect distinct prehistoric eras and mindsets[cite: 2].
+
+The project presents detailed backstory scripts alongside structured questionnaire interviews addressing cultural perspectives, social organization, technology, and art[cite: 2].
+
+## Prehistoric Chatbot Personas
+The site features three educational and creative persona reconstructions[cite: 2]:
+
+- **[Paava (TX3Y8)](/pal.html):** Aurignacian Upper Palaeolithic Europe (c. 33,000 BCE)[cite: 2]. An Ice Age reindeer hunter, flint knapper, and bone-flute musician[cite: 5].
+- **[Tashkilla (TB5PV)](/meso.html):** Later Mesolithic Southeast Britain (c. 4,500 BCE)[cite: 2]. An animist hunter-gatherer, forest-gardener, and expert flint knapper[cite: 3].
+- **[Arantxe (TO4XX)](/neo.html):** Early Neolithic Southern Britain (c. 3,800 BCE)[cite: 2, 4]. A pioneer farmer living in a timber longhouse, tending longhorn cattle, and grinding emmer wheat[cite: 4].
+
+## Main Resources & Pages
+- [Home Page](/) - Project manifesto, methodology, parameters, and avatar selection[cite: 1, 2].
+- [Paava - Palaeolithic Chatbot](/pal.html) - Aurignacian backstory script, parameters, and questionnaire transcript[cite: 1, 5].
+- [Tashkilla - Mesolithic Chatbot](/meso.html) - Mesolithic backstory script, parameters, and questionnaire transcript[cite: 1, 3].
+- [Arantxe - Neolithic Chatbot](/neo.html) - Early Neolithic backstory script, parameters, and questionnaire transcript[cite: 1, 4].
+
+## Project Parameters & Settings
+- **Platform:** Kindroid.AI[cite: 2]
+- **Base Model:** Ember LLM[cite: 2]
+- **LLM Flair:** Minimal[cite: 2]
+- **Chat Dynamism:** 0.85[cite: 2]
+- **Reasoning Effort:** Slow / Moderate[cite: 2]
+
+---
+*Last updated: August 2026*[cite: 1]
