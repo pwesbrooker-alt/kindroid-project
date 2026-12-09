@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kindroid-chatbot.netlify.app/sitemap.xml
+Sitemap: https://companions-ai.netlify.app/sitemap.xml
